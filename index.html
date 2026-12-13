@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#050807">
+<title>DEV X AURA | Official Website</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;800&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:#050807;color:#f4f4ef;font-family:Inter,sans-serif;overflow-x:hidden}
+:root{--gold:#d8b66a;--green:#00ff9c;--muted:#9aa69f}
+#matrix{position:fixed;inset:0;z-index:-1;opacity:.14}
+body:after{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(circle at 10% 20%,#06452c55,transparent 40%),radial-gradient(circle at 90% 80%,#a77a2b22,transparent 40%)}
+nav{position:fixed;top:0;width:100%;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:18px 7%;background:#050807e8;backdrop-filter:blur(15px);border-bottom:1px solid #d8b66a33}
+.logo{font-family:Orbitron;color:var(--gold);font-weight:800;letter-spacing:2px}
+nav a{color:#ddd;text-decoration:none;margin-left:15px;font-size:10px;letter-spacing:1px}
+nav a:hover{color:var(--green)}
+section{padding:100px 8%;scroll-margin-top:65px}
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:space-between;gap:40px;padding-top:130px}
+.tag{color:var(--green);letter-spacing:4px;font-size:11px;margin-bottom:20px}
+h1{font-family:Orbitron;font-size:clamp(38px,7vw,82px);line-height:1.15}
+h1 span,.title span{color:var(--gold)}
+.hero p{color:var(--muted);line-height:1.9;max-width:550px;margin:25px 0}
+.hero-img{width:min(380px,90%);aspect-ratio:1/1.15;object-fit:cover;border:1px solid #d8b66a88;border-radius:14px;box-shadow:0 0 45px #00ff9c22}
+.btn{display:inline-block;padding:14px 23px;margin:7px 8px 0 0;border:1px solid var(--gold);border-radius:4px;color:var(--gold);text-decoration:none;font-size:11px;letter-spacing:1px;transition:.3s}
+.btn:hover{background:var(--gold);color:#050807;box-shadow:0 0 25px #d8b66a55}
+.title{font-family:Orbitron;font-size:clamp(25px,4vw,40px);margin-bottom:15px}
+.sub,.about-text{color:var(--muted);line-height:1.9}
+.sub{margin-bottom:35px}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.about-img{width:100%;height:370px;object-fit:cover;border-radius:12px;border:1px solid #d8b66a66}
+.quote{color:var(--gold);font-family:Orbitron;font-size:14px;letter-spacing:2px;margin-top:25px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#ffffff09;border:1px solid #d8b66a30;border-radius:12px;padding:27px;backdrop-filter:blur(10px);transition:.3s}
+.card:hover{transform:translateY(-7px);border-color:var(--green);box-shadow:0 10px 35px #00ff9c13}
+.card h3{font-family:Orbitron;font-size:14px;color:var(--gold);margin-bottom:13px}
+.card p{color:var(--muted);font-size:13px;line-height:1.8}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.gallery img{width:100%;height:250px;object-fit:cover;border-radius:10px;border:1px solid #d8b66a44;transition:.4s}
+.gallery img:hover{transform:scale(1.025);border-color:var(--green)}
+.telegram{background:linear-gradient(135deg,#0c1712,#11100a);border:1px solid #d8b66a55;border-radius:15px;padding:35px}
+.telegram p{color:var(--muted);line-height:1.8;margin:15px 0}
+.reveal{opacity:0;transform:translateY(25px);transition:.8s}
+.reveal.show{opacity:1;transform:translateY(0)}
+footer{text-align:center;padding:30px;border-top:1px solid #d8b66a33;color:#829087;font-size:12px}
+@media(max-width:750px){
+nav{padding:15px 4%}nav a{margin-left:7px;font-size:9px}
+section{padding:80px 6%}
+.hero{flex-direction:column;text-align:center;padding-top:130px}
+.hero p{margin:20px auto}
+.about-grid{grid-template-columns:1fr}
+.grid{grid-template-columns:1fr 1fr}
+.gallery{grid-template-columns:1fr 1fr}
+.hero-img{width:75%}
+}
+@media(max-width:450px){
+.grid,.gallery{grid-template-columns:1fr}
+.gallery img{height:220px}
+}
+</style>
+</head>
+<body>
+<canvas id="matrix"></canvas>
+
+<nav>
+<div class="logo">DEV X AURA</div>
+<div>
+<a href="#home">HOME</a>
+<a href="#about">ABOUT</a>
+<a href="#skills">SKILLS</a>
+<a href="#gallery">GALLERY</a>
+<a href="#contact">CONTACT</a>
+</div>
+</nav>
+
+<main>
+<section class="hero" id="home">
+<div class="reveal">
+<div class="tag">WELCOME TO MY DIGITAL WORLD</div>
+<h1>DEV X<br><span>AURA</span></h1>
+<p>CREATIVE MIND. DIGITAL VISION. INFINITE POSSIBILITIES. Exploring technology, web design, coding and building unique digital experiences.</p>
+<a class="btn" href="#about">EXPLORE MY WORLD</a>
+<a class="btn" href="https://t.me/DEVXAURAA" target="_blank">CONNECT WITH ME</a>
+</div>
+<img class="hero-img" src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=900" alt="Technology">
+</section>
+
+<section id="about" class="reveal">
+<div class="title">ABOUT <span>ME</span></div>
+<p class="sub">THE PERSON BEHIND THE DIGITAL IDENTITY</p>
+<div class="about-grid">
+<img class="about-img" src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=900" alt="Creative workspace">
+<div class="about-text">
+I AM DEV X AURA — A CREATIVE DIGITAL PERSONALITY PASSIONATE ABOUT TECHNOLOGY, WEB DESIGN, CODING AND DIGITAL INNOVATION.
+<br><br>
+I LOVE EXPLORING NEW IDEAS, LEARNING MODERN TECHNOLOGIES AND BUILDING UNIQUE DIGITAL EXPERIENCES. MY VISION IS TO KEEP LEARNING, THINK DIFFERENTLY AND CREATE SOMETHING EXTRAORDINARY.
+<div class="quote">THINK DIFFERENT. BUILD DIFFERENT.</div>
+</div>
+</div>
+</section>
+
+<section id="skills" class="reveal">
+<div class="title">MY <span>SKILLS & INTERESTS</span></div>
+<p class="sub">THINGS I LOVE EXPLORING AND LEARNING</p>
+<div class="grid">
+<div class="card"><h3>01 / WEB DESIGN</h3><p>Creating modern and attractive website layouts.</p></div>
+<div class="card"><h3>02 / HTML & CSS</h3><p>Learning the foundations of web development.</p></div>
+<div class="card"><h3>03 / DIGITAL BRANDING</h3><p>Building unique digital identities and styles.</p></div>
+<div class="card"><h3>04 / UI CREATIVITY</h3><p>Exploring beautiful interfaces and experiences.</p></div>
+<div class="card"><h3>05 / TECH EXPLORATION</h3><p>Discovering new technology and digital ideas.</p></div>
+<div class="card"><h3>06 / COMMUNITY</h3><p>Connecting with people and sharing digital interests.</p></div>
+</div>
+</section>
+
+<section id="gallery" class="reveal">
+<div class="title">DIGITAL <span>GALLERY</span></div>
+<p class="sub">A GLIMPSE INTO MY CREATIVE WORLD</p>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1510511459019-5dda7724fd87?w=800" alt="Digital workspace">
+<img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="Technology">
+<img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800" alt="Creative work">
+</div>
+</section>
+
+<section id="contact" class="reveal">
+<div class="telegram">
+<div class="tag">LET'S CONNECT</div>
+<div class="title">JOIN MY <span>DIGITAL WORLD</span></div>
+<p>Connect with DEV X AURA on Telegram. Follow the channel and become part of the community.</p>
+<a class="btn" href="https://t.me/+V3MBaSrp9H8yODhl" target="_blank">JOIN TELEGRAM CHANNEL</a>
+<a class="btn" href="https://t.me/DEVXAURAA" target="_blank">MY TELEGRAM PROFILE</a>
+<p>USERNAME: @DEVXAURAA</p>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="logo">DEV X AURA</div>
+<p style="margin-top:12px">THINK DIFFERENT. BUILD DIFFERENT.</p>
+<p style="margin-top:8px">© 2026 DEV X AURA. ALL RIGHTS RESERVED.</p>
+</footer>
+
+<script>
+const canvas=document.getElementById("matrix");
+const ctx=canvas.getContext("2d");
+let width,height,drops;
+function setup(){
+width=canvas.width=window.innerWidth;
+height=canvas.height=window.innerHeight;
+drops=Array(Math.floor(width/18)).fill(1);
+}
+function draw(){
+ctx.fillStyle="rgba(5,8,7,0.08)";
+ctx.fillRect(0,0,width,height);
+ctx.fillStyle="#00ff9c";
+ctx.font="14px monospace";
+for(let i=0;i<drops.length;i++){
+ctx.fillText(String.fromCharCode(0x30A0+Math.random()*96),i*18,drops[i]*18);
+if(drops[i]*18>height&&Math.random()>.975)drops[i]=0;
+drops[i]++;
+}
+}
+setup();
+window.addEventListener("resize",setup);
+setInterval(draw,45);
+const observer=new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting)entry.target.classList.add("show");
+});
+},{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
